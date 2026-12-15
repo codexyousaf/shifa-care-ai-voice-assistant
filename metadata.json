@@ -1,0 +1,6 @@
+{
+  "name": "ShifaCare AI",
+  "description": "Server-side AI intent, chat orchestration, and voice reception layer for ShifaCare Family Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
